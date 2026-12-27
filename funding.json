@@ -1,0 +1,34 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Bharath Chander Reddy",
+    "email": "hello@sibhave.tech",
+    "description": "Founder of Sibhave and maintainer of wahtuh-pho. Sibhave has zero paying customers yet and zero marketing spend; its demo is live. LinkedIn: https://www.linkedin.com/in/bharath-bheemreddy-566b06457 GitHub: https://github.com/desukab",
+    "webpageUrl": {"url": "https://sibhave.tech"}
+  },
+  "projects": [{
+    "guid": "wahtuh-pho-voice-stack",
+    "name": "wahtuh-pho open voice stack for India",
+    "description": "Extend wahtuh-pho (public Apache-2.0 dictation app, v0.4.1, 7 on-device languages) into a free open-source voice stack for India: streaming speech-to-text and text-to-speech, with a public target of under 500ms response (target, not a claim), Apache-2.0 licence, and a free hosted tier for students, developers and businesses under Rs 20 lakh yearly revenue. Sibhave managed service sustains work above that line. Guardrails: no voice cloning without recorded consent; AI disclosure in greeting. Milestones: months 1-2 public repo, benchmark harness, baseline latency; 3-4 distilled streaming TTS first release and free demo; 5-6 phone-audio STT, Indian English and Telugu evaluation; 7-8 free tier with Rs 20 lakh rule and docs; 9 v1.0 and public report. Quarterly community updates.",
+    "webpageUrl": {"url": "https://projects.sibhave.tech"},
+    "repositoryUrl": {"url": "https://github.com/desukab/wahtuh-pho"},
+    "licenses": ["spdx:Apache-2.0"],
+    "tags": ["speech-to-text", "text-to-speech", "voice", "india", "accessibility", "streaming"]
+  }],
+  "funding": {
+    "channels": [{"guid": "bank-transfer", "type": "bank", "address": "", "description": "Please email hello@sibhave.tech for bank transfer details."}],
+    "plans": [{
+      "guid": "foss-united-grant",
+      "status": "active",
+      "name": "FOSS United grant request: open voice stack",
+      "description": "Rs 5,00,000 over 9 months for GPU time, data, evaluation and maintainer time. Milestones: months 1-2 public repo, benchmark harness, baseline latency; 3-4 distilled streaming TTS first release and free demo; 5-6 phone-audio STT, Indian English and Telugu evaluation; 7-8 free tier with Rs 20 lakh rule and docs; 9 v1.0 and public report. Quarterly community updates, milestones public in funding.json.",
+      "amount": 500000,
+      "currency": "INR",
+      "frequency": "other",
+      "channels": ["bank-transfer"]
+    }]
+  }
+}
